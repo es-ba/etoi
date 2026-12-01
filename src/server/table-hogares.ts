@@ -24,28 +24,8 @@ export function hogares(context:TableContext):TableDefinition {
         },
 
         {
-            "name": "observaciones",
-            "typeName": "text",
-            "nullable": true
-        },
-        {
-            "name": "gg1",
-            "typeName": "bigint",
-            "nullable": true
-        },
-        {
             "name": "entrea",
             "typeName": "bigint",
-            "nullable": true
-        },
-        {
-            "name": "f_realiz_o",
-            "typeName": "date",
-            "nullable": true
-        },
-        {
-            "name": "fijo",
-            "typeName": "text",
             "nullable": true
         },
         {
@@ -61,31 +41,6 @@ export function hogares(context:TableContext):TableDefinition {
         {
             "name": "nombrer",
             "typeName": "text",
-            "nullable": true
-        },
-        {
-            "name": "sorteo",
-            "typeName": "bigint",
-            "nullable": true
-        },
-        {
-            "name": "tp",
-            "typeName": "bigint",
-            "nullable": true
-        },
-        {
-            "name": "cr_num_miembro",
-            "typeName": "bigint",
-            "nullable": true
-        },
-        {
-            "name": "msnombre",
-            "typeName": "text",
-            "nullable": true
-        },
-        {
-            "name": "cr_num_miembro_ing",
-            "typeName": "bigint",
             "nullable": true
         },
         {

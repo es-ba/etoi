@@ -10,13 +10,6 @@ export function visitas_sup(context:TableContext):TableDefinition {
         {"name": "operativo", "typeName": "text", "nullable": false},
         {"name": "vivienda", "typeName": "text", "nullable": false},
         {"name": "visita", "typeName": "bigint", "nullable": false},    
-        {"name": "anoenc_sup", "typeName": "bigint", "nullable": true},
-        {"name": "rol_sup", "typeName": "text", "nullable": true},
-        {"name": "per_sup", "typeName": "bigint", "nullable": true},
-        {"name": "usu_sup", "typeName": "text", "nullable": true},
-        {"name": "fecha_sup", "typeName": "text", "nullable": true},
-        {"name": "hora_sup", "typeName": "text", "nullable": true},
-        {"name": "anotacion_sup", "typeName": "text", "nullable": true},
         // variables de los casilleros de pcetoi (tabledef_generate de meta-enc)
         {"name": "fecha1",             "typeName": "date",    "nullable": true},
         {"name": "hora1",              "typeName": "interval", "nullable": true},

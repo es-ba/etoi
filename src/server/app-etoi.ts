@@ -8,13 +8,9 @@ import {procedures} from "./procedures-etoi"
 import { viviendas           } from './table-viviendas';
 import { visitas             } from './table-visitas';
 import { hogares             } from './table-hogares';
-import { visitas_web         } from './table-visitas_web';
-import { visitas_tel         } from './table-visitas_tel';
-import { visitas_pres        } from './table-visitas_pres';
 import { personas            } from './table-personas';
 import { visitas_sup         } from './table-visitas_sup';
 import { hogares_sup         } from './table-hogares_sup';
-import { personas_sup        } from './table-personas_sup';
 
 const APP_DM_VERSION="#26-11-12";
 
@@ -91,13 +87,10 @@ export function emergeAppetoi<T extends Constructor<dmencu.AppAppDmEncuType>>(Ba
             personas,
             visitas_sup,
             hogares_sup,
-            visitas_web,
-            visitas_tel,
-            visitas_pres,
-            personas_sup,
         }
+        // ETOI no tiene personas de supervisión (ningún formulario de pcetoi la usa): se saca la de dmencu
+        delete(this.getTableDefinition.personas_sup);
         // delete(this.getTableDefinition.personas);
-        // delete(this.getTableDefinition.personas_sup);
         // delete(this.getTableDefinition.hogares);
         // delete(this.getTableDefinition.hogares_sup);
         // delete(this.getTableDefinition.visitas);

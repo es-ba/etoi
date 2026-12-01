@@ -10,7 +10,6 @@ export function visitas(context:TableContext):TableDefinition {
         {"name": "operativo", "typeName": "text", "nullable": false},
         {"name": "vivienda", "typeName": "text", "nullable": false},
         {"name": "visita", "typeName": "integer", "nullable": false},    
-        {"name": "anoenc", "typeName": "bigint", "nullable": true},
         {"name": "rol", "typeName": "text", "nullable": true},
         {"name": "per", "typeName": "integer", "nullable": true},
         {"name": "usu", "typeName": "text", "nullable": true},
